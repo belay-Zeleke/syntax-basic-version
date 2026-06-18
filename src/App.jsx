@@ -12,3 +12,19 @@ function App() {
 }
 
 export default App;
+
+
+
+
+
+// About page
+// Services page
+// Projects page
+
+
+// Testimonials section
+// Footer
+// Navigation                       
+// Contact page
+// Technology page
+// Team page

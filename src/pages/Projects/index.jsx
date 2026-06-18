@@ -5,49 +5,57 @@ const projects = [
     title: "Saron Orthopedic Center",
     category: "Healthcare",
     image:
-      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d",
+      "https://syntaxsoftwaresolution.com/images/projects/saron%20orthopedic/home.png",
+    technologies: ["React", "Node.js", "MySQL"],
   },
   {
     title: "Godu General Trading",
     category: "Trading",
     image:
-      "https://images.unsplash.com/photo-1556740749-887f6717d7e4",
+      "https://syntaxsoftwaresolution.com/images/projects/godu%20general%20trading/home%20page.png",
+    technologies: ["React", "Express", "MySQL"],
   },
   {
     title: "VanguardX Import & Export",
     category: "Import & Export",
     image:
-      "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3",
+      "https://syntaxsoftwaresolution.com/images/projects/vangard/home.png",
+    technologies: ["React", "Node.js", "MySQL"],
   },
   {
     title: "Zeban Security Services",
     category: "Security",
     image:
-      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+      "https://syntaxsoftwaresolution.com/images/projects/zeban%20security/home%20page%20(1).png",
+    technologies: ["React", "Node.js", "MongoDB"],
   },
   {
     title: "Dubai Furniture ET",
     category: "E-Commerce",
     image:
-      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+      "https://syntaxsoftwaresolution.com/images/projects/dubai%20furniture/home%20(1).png",
+    technologies: ["React", "Express", "Stripe"],
   },
   {
     title: "Mela Exam",
     category: "EdTech",
     image:
-      "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+      "https://syntaxsoftwaresolution.com/images/projects/mela%20exam/home.png",
+    technologies: ["React", "Node.js", "MySQL"],
   },
   {
     title: "DUX Architects",
     category: "Architecture",
     image:
-      "https://images.unsplash.com/photo-1511818966892-d7d671e672a2",
+      "https://syntaxsoftwaresolution.com/images/projects/dux%20architects/arc-architecture.png",
+    technologies: ["React", "Laravel", "MySQL"],
   },
   {
     title: "Kidest Shiro Cafe",
     category: "Restaurant",
     image:
-      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+      "https://syntaxsoftwaresolution.com/images/projects/resturant%20manegement/waiters%20screen%20(1).png",
+    technologies: ["React", "Node.js", "Firebase"],
   },
 ];
 
@@ -55,14 +63,32 @@ function Projects() {
   return (
     <MainLayout>
       <section className="py-24 bg-slate-50">
+
         <div className="container-custom">
 
+          {/* Header */}
           <div className="text-center max-w-3xl mx-auto">
-            <span className="text-[#1C2A53] font-semibold uppercase tracking-wider">
+
+            <span
+              className="
+                text-[#1C2A53]
+                font-semibold
+                uppercase
+                tracking-wider
+              "
+            >
               Our Projects
             </span>
 
-            <h1 className="text-4xl lg:text-5xl font-bold mt-4 text-[#1C2A53]">
+            <h1
+              className="
+                text-4xl
+                lg:text-5xl
+                font-bold
+                mt-4
+                text-[#1C2A53]
+              "
+            >
               Digital Solutions Across Industries
             </h1>
 
@@ -71,16 +97,77 @@ function Projects() {
               education, engineering, architecture, trading,
               security and e-commerce.
             </p>
+
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+          {/* Stats */}
+          <div className="grid md:grid-cols-3 gap-8 mt-16 mb-20">
+
+            <div
+              className="
+                bg-white
+                rounded-3xl
+                p-8
+                text-center
+                shadow-sm
+              "
+            >
+              <h3 className="text-4xl font-bold text-[#1C2A53]">
+                50+
+              </h3>
+
+              <p className="text-slate-600 mt-2">
+                Projects Delivered
+              </p>
+            </div>
+
+            <div
+              className="
+                bg-white
+                rounded-3xl
+                p-8
+                text-center
+                shadow-sm
+              "
+            >
+              <h3 className="text-4xl font-bold text-[#1C2A53]">
+                10+
+              </h3>
+
+              <p className="text-slate-600 mt-2">
+                Industries Served
+              </p>
+            </div>
+
+            <div
+              className="
+                bg-white
+                rounded-3xl
+                p-8
+                text-center
+                shadow-sm
+              "
+            >
+              <h3 className="text-4xl font-bold text-[#1C2A53]">
+                100%
+              </h3>
+
+              <p className="text-slate-600 mt-2">
+                Client Focus
+              </p>
+            </div>
+
+          </div>
+
+          {/* Projects Grid */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 
             {projects.map((project) => (
               <div
                 key={project.title}
                 className="
                   bg-white
-                  rounded-2xl
+                  rounded-3xl
                   overflow-hidden
                   shadow-sm
                   hover:shadow-2xl
@@ -89,17 +176,25 @@ function Projects() {
                   duration-300
                 "
               >
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="
-                    w-full
-                    h-56
-                    object-cover
-                  "
-                />
 
-                <div className="p-6">
+                <div className="overflow-hidden">
+
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="
+                      w-full
+                      h-56
+                      object-cover
+                      hover:scale-110
+                      transition-transform
+                      duration-500
+                    "
+                  />
+
+                </div>
+
+                <div className="p-8">
 
                   <span
                     className="
@@ -116,34 +211,47 @@ function Projects() {
                     {project.category}
                   </span>
 
-                  <h3 className="text-xl font-semibold mt-4">
+                  <h3 className="text-2xl font-bold mt-4 text-[#1C2A53]">
                     {project.title}
                   </h3>
 
-                  <p className="mt-3 text-slate-600">
+                  <p className="mt-4 text-slate-600 leading-relaxed">
                     Custom digital solution designed to improve
-                    business operations, customer experience,
+                    business operations, customer experience
                     and organizational efficiency.
                   </p>
 
-                  <button
-                    className="
-                      mt-5
-                      text-[#1C2A53]
-                      font-semibold
-                      hover:underline
-                    "
-                  >
-                    View Case Study →
-                  </button>
+                  <div className="flex flex-wrap gap-2 mt-5">
+
+                    {project.technologies.map((tech) => (
+                      <span
+                        key={tech}
+                        className="
+                          px-3
+                          py-1
+                          bg-slate-100
+                          rounded-full
+                          text-xs
+                          font-medium
+                        "
+                      >
+                        {tech}
+                      </span>
+                    ))}
+
+                  </div>
+
+                  
 
                 </div>
+
               </div>
             ))}
 
           </div>
 
         </div>
+
       </section>
     </MainLayout>
   );

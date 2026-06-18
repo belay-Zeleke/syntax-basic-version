@@ -15,11 +15,12 @@ function Navbar() {
     bg-white/95
     backdrop-blur-md
     border-b
+
   "
     >
       <div className="container-custom">
 
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-12">
 
           <Link to="/">
             <img
